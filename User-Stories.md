@@ -34,6 +34,23 @@
         * I can click on Demo User button to log in and access the site as a normal user.
             * So that I can test the site without entering any credentials.
 
+# Clubs and Joining Clubs
+### Read
+- As a logged in user, I want to be able to view all clubs connected to my school.
+    - When I'm on the `insertpagehere` page:
+        - I can view all the clubs connected to my school.
+### Create
+- As a logged in user, I want to be able to join a club connected to my school.
+    - When I'm on the `insertpagehere` page:
+        - I can click the "Join this club" button,
+            - So that I can become a member of that club.
+### Delete
+- As a logged in user, I want to be able to leave any club I have joined.
+    - When I'm on the `insertpagehere` page:
+        - I can click the "Leave this club" button,
+            - So that I can no longer be a member of that club.
+
+
 # Events and RSVP's
 
  ### Create
