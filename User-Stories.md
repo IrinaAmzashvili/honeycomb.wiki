@@ -12,6 +12,7 @@ Logged in users can change their RSVP response to events hosted by a club they h
          - So that I can create an RSVP for that event. 
  ## Read
   - As a logged in user, I want to be able to read all of my RSVP's for any given event. 
+    - When I'm on the _insertpagehere_ page: 
  ## Edit
   - As a logged in user, I want to be able to edit an RSVP that I made for an event. 
     - When I'm on the _insertpagehere_ page:
