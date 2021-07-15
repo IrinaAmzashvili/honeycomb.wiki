@@ -26,8 +26,10 @@
     - When I'm on the `insertpagehere` page: 
       - I can click the "Remove RSVP" button.
         - So that I can remove my RSVP for that event. 
+
 \
 \
+
 # Calendar of Club Events
 
   ### Read 
