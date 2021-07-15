@@ -55,7 +55,7 @@
 
 ### Delete
 - As a logged in user, I want to be able to delete a club that I made.
-    - When I'm on the insertpagehere page:
+    - When I'm on the `insertpagehere` page:
         - I can click the "Remove club" button.
             - So that I can remove the club I made.
 
@@ -117,7 +117,7 @@
 # Search by Club
 ### Read
 - As a logged in user, I want to be able to search clubs filtered by a specific club name.
-    - When I'm on the insertpagehere page:
+    - When I'm on the `insertpagehere` page:
         - I can type a specific club name in the search bar,
             - So that I can view all available clubs by that specific club name.
 
