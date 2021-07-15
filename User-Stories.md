@@ -114,7 +114,7 @@
        - I can click the "Calendar" button.
          - So that I can read all of the events of a certain club for any given month. 
 
-# Club Search
+# Search by Club
 ### Read
 - As a logged in user, I want to be able to search clubs filtered by a specific club name.
     - When I'm on the insertpagehere page:
