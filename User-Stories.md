@@ -36,10 +36,29 @@
 
 # Clubs and Joining Clubs
 ## Clubs
+### Create
+- As a logged in user, I want to be able to create my own clubs.
+    - When I'm on the `insertpagehere` page:
+        - I can click the "Create club" button,
+            - So that I can create my own club.
+
 ### Read
 - As a logged in user, I want to be able to view all clubs connected to my school.
     - When I'm on the `insertpagehere` page:
         - I can view all the clubs connected to my school.
+
+### Edit
+- As a logged in user, I want to be able to edit a club I made.
+    - When I'm on the `insertpagehere` page:
+        - I can click the "Edit club" button.
+            - So that I can revise the details of my club.
+
+### Delete
+- As a logged in user, I want to be able to delete a club that I made.
+    - When I'm on the insertpagehere page:
+        - I can click the "Remove club" button.
+            - So that I can remove the club I made.
+
 
 ## Joining Clubs
 ### Create
@@ -94,6 +113,13 @@
      - When I'm on the `insertpagehere` page: 
        - I can click the "Calendar" button.
          - So that I can read all of the events of a certain club for any given month. 
+
+# Club Search
+### Read
+- As a logged in user, I want to be able to search clubs filtered by a specific club name.
+    - When I'm on the insertpagehere page:
+        - I can type a specific club name in the search bar,
+            - So that I can view all available clubs by that specific club name.
 
 # Club Categories
 ### Read
