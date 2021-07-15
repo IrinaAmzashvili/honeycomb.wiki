@@ -1,1 +1,12 @@
 User Stories
+
+
+Logged in users can RSVP to events hosted by a club they have joined.
+Logged in users can change their RSVP response to events hosted by a club they have joined.
+
+# Events and RSVP's
+ ## CREATE
+  - As a logged in user, I want to be able to create an RSVP for an event. 
+   - When I'm on the _insertpagehere_ page:
+    - I can click the "Attend event" button.
+     - So that I can create an RSVP for that event. 
