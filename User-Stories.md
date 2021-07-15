@@ -79,7 +79,27 @@
 
 # Events and RSVP's
 ## Events
+### Create
+- As a logged in user, and a creator of the club, I want to be able to create new events for my club
+    - While on the clubs page:
+        - I want to be able to select a Time, Date, Location, and enter a description fort the event I am creating
+        - After submitting the new event I want the newly created event to populate onto the Club Page
+            - So other logged in users can view upcoming events for my club.
 
+### Update
+- As a logged in user, and creator of the club, I want to be able to update  events for my club
+    - Wile on the clubs page:
+        - I want to be able to select and edit button that will allow me to change the Time, Date, location, or description of an event that I have created.
+        - After Completing the update for my event I want the edited event to populate onto the Club Page
+            - So other logged in users can view the changes to the upcoming events for my club.
+
+
+### Delete
+- As a logged in user, and creator of the club, I want to be able to cancel  events for my club
+    - Wile on the clubs page:
+        - I want to be able to easily click on a cancel event button to delete the event.
+        - After deleting the event I want the event to no longer be visible on the clubs page
+            - So that other logged in users can view the changes made to the upcoming events for my club.
 ## RSVP's
  ### Create
   - As a logged in user, I want to be able to create an RSVP for an event. 
