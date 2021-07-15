@@ -1,6 +1,6 @@
-User Stories
+#User Stories
 
-# CRUD FOR RSVP ADDED! :D 
+### CRUD for RSVP and Calendars ADDED! :D - Michael
 
 # Events and RSVP's
 
