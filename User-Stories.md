@@ -35,15 +35,22 @@
             * So that I can test the site without entering any credentials.
 
 # Clubs and Joining Clubs
+## Clubs
 ### Read
 - As a logged in user, I want to be able to view all clubs connected to my school.
     - When I'm on the `insertpagehere` page:
         - I can view all the clubs connected to my school.
+
+## Joining Clubs
 ### Create
 - As a logged in user, I want to be able to join a club connected to my school.
     - When I'm on the `insertpagehere` page:
         - I can click the "Join this club" button,
             - So that I can become a member of that club.
+### Read
+- As a logged in user, I want to be able to view all the clubs I am a member of.
+    - When I'm on the `insertpagehere` page:
+        - I can view all the clubs I am a member of.
 ### Delete
 - As a logged in user, I want to be able to leave any club I have joined.
     - When I'm on the `insertpagehere` page:
@@ -52,7 +59,9 @@
 
 
 # Events and RSVP's
+## Events
 
+## RSVPs
  ### Create
   - As a logged in user, I want to be able to create an RSVP for an event. 
      - When I'm on the `insertpagehere` page:
