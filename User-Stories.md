@@ -1,13 +1,13 @@
 ### CRUD Added for RSVP, R added for Calendar. :) -Michael
 
 ***
-# Users - To be reviewed
+# Users
 
 ### Sign Up
 * As an unregistered and unauthorized user I want to be able to sign up for the website via a sign-up form.
     * When I'm on the `/signup` page:
         * I would like to use a form to sign up for an account using an email address, username and password.
-        * Upon successful form submission I'd like to be logged in to the site and redirected to the homepage.
+        * Upon successful form submission I'd like to be logged in to the site and redirected to the clubs page.
     * When I enter invalid data on the sign-up form
         * I would like to be informed of what data was incorrect and repopulate my form with the valid data I've already entered (Not the password).
             * So that I can try again without having to re-enter all of the data.
@@ -16,8 +16,8 @@
 * As a registered and unauthorized user I want to be able to log in to the website via a log-in form.
     * When I'm on the `/login` page:
         * I would like to be able to enter my username and password into a form.
-        * I would like to be redirected to the homepage upon successful submission of the log-in form.
-            * So that I can continue my search for a new hobby.
+        * I would like to be redirected to the clubs page upon successful submission of the log-in form.
+            * So that I can start my search for a club.
     * When I enter invalid data on the log-in form:
         * I would like to be notified of what data was invalid and I want the form to repopulate the valid data I've already entered (Not the password).
             * So that I don't have to re-enter things that were correct.
@@ -25,12 +25,12 @@
 ### Log Out
 * As a registered and authorized user I want to be able to log out of the website via a button in the navbar.
     * While on any page of the site:
-        * I would like to be able to click a button to log out and be redirected to the homepage.
+        * I would like to be able to click a button to log out and be redirected to the splash page.
             * So that I can protect my privacy and keep my information secure.
 
 ### Demo User
 * As an unregistered and unauthorized user I would like to easily find a button in the navbar to allow me to visit the site as a guest without signing up or logging in.
-    * While on any page of the site:
+    * While on the splash page of the site:
         * I can click on Demo User button to log in and access the site as a normal user.
             * So that I can test the site without entering any credentials.
 
@@ -82,7 +82,7 @@
 ### Create
 - As a logged in user, and a creator of the club, I want to be able to create new events for my club
     - While on the clubs page:
-        - I want to be able to select a Time, Date, Location, and enter a description fort the event I am creating
+        - I want to be able to select a Time, Date, Location, and enter a description for the event I am creating
         - After submitting the new event I want the newly created event to populate onto the Club Page
             - So other logged in users can view upcoming events for my club.
 
@@ -90,7 +90,7 @@
 - As a logged in user, and creator of the club, I want to be able to update  events for my club
     - Wile on the clubs page:
         - I want to be able to select and edit button that will allow me to change the Time, Date, location, or description of an event that I have created.
-        - After Completing the update for my event I want the edited event to populate onto the Club Page
+        - After Completing the update for my event I want the edited event to populate onto the Club Page calendar
             - So other logged in users can view the changes to the upcoming events for my club.
 
 
@@ -131,7 +131,7 @@
   ### Read 
    - As a logged in user, I want to be able to read all of the events that are happening in a club throughout any given month.
      - When I'm on the `insertpagehere` page: 
-       - I can click the "Calendar" button.
+       - I can view a calendar.
          - So that I can read all of the events of a certain club for any given month. 
 
 # Search by Club
