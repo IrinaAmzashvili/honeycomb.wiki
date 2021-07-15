@@ -19,3 +19,4 @@ Logged in users can change their RSVP response to events hosted by a club they h
   - As a logged in user, I want to be able to delete an RSVP that I made for an event. 
     - When I'm on the _insertpagehere_ page: 
       - I can click the "Remove RSVP" button.
+        - So that I can remove my RSVP for that event. 
