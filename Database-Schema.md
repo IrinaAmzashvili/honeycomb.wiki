@@ -1,1 +1,1 @@
-The schema will go here
+![image](https://user-images.githubusercontent.com/79103461/125872285-73f7d519-788d-4f33-9b98-9d4ad6fb67fd.png)
