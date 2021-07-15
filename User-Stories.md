@@ -1,8 +1,6 @@
 User Stories
 
-
-Logged in users can RSVP to events hosted by a club they have joined.
-Logged in users can change their RSVP response to events hosted by a club they have joined.
+# CRUD FOR RSVP ADDED! :D 
 
 # Events and RSVP's
 
