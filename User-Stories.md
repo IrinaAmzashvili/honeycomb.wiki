@@ -1,7 +1,7 @@
 ### CRUD Added for RSVP, R added for Calendar. :) -Michael
 # User Stories
-&nbsp;
-&nbsp;
+
+
 # Events and RSVP's
 
  ### Create
@@ -26,8 +26,8 @@
     - When I'm on the `insertpagehere` page: 
       - I can click the "Remove RSVP" button.
         - So that I can remove my RSVP for that event. 
-&nbsp;
-&nbsp;
+
+
 # Calendar of Club Events
 
   ### Read 
