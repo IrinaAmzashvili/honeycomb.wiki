@@ -61,7 +61,7 @@
 # Events and RSVP's
 ## Events
 
-## RSVPs
+## RSVP's
  ### Create
   - As a logged in user, I want to be able to create an RSVP for an event. 
      - When I'm on the `insertpagehere` page:
