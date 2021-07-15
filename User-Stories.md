@@ -26,3 +26,10 @@ User Stories
     - When I'm on the `insertpagehere` page: 
       - I can click the "Remove RSVP" button.
         - So that I can remove my RSVP for that event. 
+
+# Calendar of Club Events
+  ## Read 
+   - As a logged in user, I want to be able to read all of the events that are happening in a club throughout any given month.
+     - When I'm on the `insertpagehere` page: 
+       - I can click the "Calendar" button.
+         - So that I can read all of the events of a certain club for any given month.  
