@@ -1,4 +1,4 @@
-###CRUD Added for RSVP, R added for Calendar. :) -Michael
+### CRUD Added for RSVP, R added for Calendar. :) -Michael
 #User Stories
 \
 \
