@@ -17,3 +17,4 @@ Logged in users can change their RSVP response to events hosted by a club they h
         - So that I can revise details of my RSVP for that event. 
  ## Delete
   - As a logged in user, I want to be able to delete an RSVP that I made for an event. 
+    - When I'm on the _insertpagehere_ page: 
