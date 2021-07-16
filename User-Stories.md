@@ -95,7 +95,7 @@
 
 ### Delete
 - As a logged in user, and creator of the club, I want to be able to cancel  events for my club
-    - Wile on the `/clubs/:id` page:
+    - While on the `/clubs/:id` page:
         - I want to be able to easily click on a cancel event button to delete the event.
         - After deleting the event I want the event to no longer be visible on the clubs page
             - So that other logged in users can view the changes made to the upcoming events for my club.
