@@ -1,4 +1,4 @@
-### CRUD Added for RSVP, R added for Calendar. :) -Michael
+
 
 ***
 # Users
