@@ -32,7 +32,6 @@ This page displays all the clubs, logged in user can view all of the clubs displ
 ### Specific club page
 This page displays the details of club including the club's name, club's location, club's organizer, club's members, club's upcoming events. Logged in user can update the information of club they created, delete the club they created. Logged in user can create an event under their own club, and update, delete the events they created. Logged in user can click the attend button to RSVP the events and click the edit RSVP button to change RSVP and logged in user can see a calender which shows all of the events posted by club.
 * `GET /clubs/:id`
-* `PUT /clubs/:id`
 * `DELETE /clubs/:id`
 
 
