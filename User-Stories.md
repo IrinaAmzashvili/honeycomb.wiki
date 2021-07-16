@@ -83,14 +83,14 @@
 - As a logged in user, and a creator of the club, I want to be able to create new events for my club
     - While on the `/clubs/:id` page:
         - I want to be able to select a Time, Date, Location, and enter a description for the event I am creating
-        - After submitting the new event I want the newly created event to populate onto the Club Page
+        - After submitting the new event I want the newly created event to populate onto the `/clubs/:id` page
             - So other logged in users can view upcoming events for my club.
 
 ### Update
 - As a logged in user, and creator of the club, I want to be able to update  events for my club
     - Wile on the `/clubs/:id` page:
         - I want to be able to select and edit button that will allow me to change the Time, Date, location, or description of an event that I have created.
-        - After Completing the update for my event I want the edited event to populate onto the Club Page calendar
+        - After Completing the update for my event I want the edited event to populate onto the `/clubs/:id` page calendar
             - So other logged in users can view the changes to the upcoming events for my club.
 
 
