@@ -38,24 +38,24 @@
 ## Clubs
 ### Create
 - As a logged in user, I want to be able to create my own clubs.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs` page:
         - I can click the "Create club" button,
             - So that I can create my own club.
 
 ### Read
 - As a logged in user, I want to be able to view all clubs connected to my school.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs` page:
         - I can view all the clubs connected to my school.
 
 ### Edit
 - As a logged in user, I want to be able to edit a club I made.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs/:id` page:
         - I can click the "Edit club" button.
             - So that I can revise the details of my club.
 
 ### Delete
 - As a logged in user, I want to be able to delete a club that I made.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs/:id` page:
         - I can click the "Remove club" button.
             - So that I can remove the club I made.
 
@@ -63,16 +63,16 @@
 ## Joining Clubs
 ### Create
 - As a logged in user, I want to be able to join a club connected to my school.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs/:id` page:
         - I can click the "Join this club" button,
             - So that I can become a member of that club.
 ### Read
 - As a logged in user, I want to be able to view all the clubs I am a member of.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/user/:id` page:
         - I can view all the clubs I am a member of.
 ### Delete
 - As a logged in user, I want to be able to leave any club I have joined.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs/:id` and `/user/:id` page:
         - I can click the "Leave this club" button,
             - So that I can no longer be a member of that club.
 
@@ -81,14 +81,14 @@
 ## Events
 ### Create
 - As a logged in user, and a creator of the club, I want to be able to create new events for my club
-    - While on the clubs page:
+    - While on the `/clubs/:id` page:
         - I want to be able to select a Time, Date, Location, and enter a description for the event I am creating
         - After submitting the new event I want the newly created event to populate onto the Club Page
             - So other logged in users can view upcoming events for my club.
 
 ### Update
 - As a logged in user, and creator of the club, I want to be able to update  events for my club
-    - Wile on the clubs page:
+    - Wile on the `/clubs/:id` page:
         - I want to be able to select and edit button that will allow me to change the Time, Date, location, or description of an event that I have created.
         - After Completing the update for my event I want the edited event to populate onto the Club Page calendar
             - So other logged in users can view the changes to the upcoming events for my club.
@@ -96,31 +96,25 @@
 
 ### Delete
 - As a logged in user, and creator of the club, I want to be able to cancel  events for my club
-    - Wile on the clubs page:
+    - Wile on the `/clubs/:id` page:
         - I want to be able to easily click on a cancel event button to delete the event.
         - After deleting the event I want the event to no longer be visible on the clubs page
             - So that other logged in users can view the changes made to the upcoming events for my club.
 ## RSVP's
  ### Create
   - As a logged in user, I want to be able to create an RSVP for an event. 
-     - When I'm on the `insertpagehere` page:
+     - When I'm on the `/clubs/:id` page:
        - I can click the "Attend event" button.
          - So that I can create an RSVP for that event. 
 
  ### Read
   - As a logged in user, I want to be able to read all of my RSVP's for any given event. 
-    - When I'm on the `insertpagehere` page: 
+    - When I'm on the `/users/:id` page: 
       - I can read all of the RSVP's that I've made to events. 
-
- ### Edit
-  - As a logged in user, I want to be able to edit an RSVP that I made for an event. 
-    - When I'm on the `insertpagehere` page:
-      - I can click the "Edit RSVP" button.
-        - So that I can revise details of my RSVP for that event. 
 
  ### Delete
   - As a logged in user, I want to be able to delete an RSVP that I made for an event. 
-    - When I'm on the `insertpagehere` page: 
+    - When I'm on the `/clubs/:id` and `/users/:id` page: 
       - I can click the "Remove RSVP" button.
         - So that I can remove my RSVP for that event. 
 
@@ -130,21 +124,21 @@
 
   ### Read 
    - As a logged in user, I want to be able to read all of the events that are happening in a club throughout any given month.
-     - When I'm on the `insertpagehere` page: 
+     - When I'm on the `/clubs/:id` page: 
        - I can view a calendar.
          - So that I can read all of the events of a certain club for any given month. 
 
 # Search by Club
 ### Read
 - As a logged in user, I want to be able to search clubs filtered by a specific club name.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs` page:
         - I can type a specific club name in the search bar,
             - So that I can view all available clubs by that specific club name.
 
 # Club Categories
 ### Read
 - As a logged in user, I want to be able to view all clubs filtered by a specific category.
-    - When I'm on the `insertpagehere` page:
+    - When I'm on the `/clubs` page:
         - I can choose a category via a dropdown,
             - So that I can view all available clubs under that category
  
