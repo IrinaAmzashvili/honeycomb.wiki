@@ -19,7 +19,7 @@ Honeycomb is a social based academic platform that allows users to easily see av
 
 <br>
 
-## [API Documentation](./api-documentation)
+## [API Documentation](./api-routes)
 * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 <br>
