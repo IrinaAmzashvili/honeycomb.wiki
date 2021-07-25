@@ -9,7 +9,7 @@ Honeycomb is a social based academic platform that allows users to easily see av
 
 <br>
 
-## [Users Stories](./users-stories)
+## [Users Stories](./user-stories)
 * List of user stories for each feature and their respective acceptance criteria
 
 <br>
